@@ -1,2 +1,3 @@
 - [ ] Algorithm Complexity:Big O
 - [ ]  Sorting: One n*log(n) sorting algorithm, preferably two (say, quicksort and merge sort).
+- [ ] Hashtables: You should be able to implement one using only arrays in your favorite language
