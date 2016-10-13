@@ -1,2 +1,2 @@
 - [ ] Algorithm Complexity:Big O
-- [x]  Sorting: One n*log(n) sorting algorithm, preferably two (say, quicksort and merge sort).
+- [ ]  Sorting: One n*log(n) sorting algorithm, preferably two (say, quicksort and merge sort).
